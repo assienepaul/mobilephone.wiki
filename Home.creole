@@ -1,0 +1,2 @@
+==Welcome to the mobilephone wiki!==
+This is Paul, working to understand how this ==plateform is working
